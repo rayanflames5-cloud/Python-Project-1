@@ -1,6 +1,6 @@
 """
 exception_handling_lab.py
-@author: Rayan Aitoufkir ITP 150
+@author: Rayan Aitoufkir
 Date Created: November 26, 2026
 This script works through the basics of understanding errors and exceptions
 and exception handlers.
